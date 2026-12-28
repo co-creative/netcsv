@@ -131,8 +131,8 @@ The [agent guide](https://co-creative.github.io/netcsv/FOR_AGENTS.html) gives th
 For Claude Code, install the guide as a skill ([other agents](https://co-creative.github.io/netcsv/AGENT_SKILL.html)):
 
 ```
-/plugin marketplace add co-creative/netcsv
-/plugin install netcsv@netcsv
+/plugin marketplace add co-creative/plugins
+/plugin install netcsv@co-creative
 ```
 
 ## Build
