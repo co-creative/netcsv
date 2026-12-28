@@ -11,6 +11,13 @@
   "license": "MIT",
   "favicon": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='#5b3fd9'/><rect x='8' y='9' width='16' height='14' rx='2' fill='none' stroke='white' stroke-width='2.2'/><path d='M8 14h16M8 18.5h16M14 9v14' stroke='white' stroke-width='1.8'/></svg>",
   "search": { "examples": ["header", "quote"] },
+  // The agent skill, made from FOR_AGENTS.md (checked by AgentSkillTests).
+  "agentGuide": {
+    "page": "FOR_AGENTS.md",
+    "skillName": "netcsv",
+    "skillDescription": "Use when writing, reviewing or fixing C# code that reads, inspects or writes CSV with Net.Code.Csv: ReadCsv, WriteCsv, CsvInspector, CsvBehaviour, CsvReadReport, [CsvFormat] or a CSV schema, or when a CSV file of unknown layout must be read in a project that uses it. Gives the call for each task, the rules to follow, and the fix for each error.",
+    "command": "dotnet run --project Net.Code.Csv.Site -- docs --skill plugins/netcsv/skills/netcsv/SKILL.md"
+  },
   "tabs": [
     { "title": "Get started", "section": "start" },
     { "title": "Guide", "section": "guide" },
@@ -52,6 +59,7 @@
       "pages": [
         { "path": "CLI.md", "title": "The netcsv command" },
         { "path": "MCP.md", "title": "The netcsv MCP server" },
+        { "path": "AGENT_SKILL.md", "title": "The agent skill" },
         { "path": "PLAYGROUND.md", "title": "The playground" }
       ]
     },

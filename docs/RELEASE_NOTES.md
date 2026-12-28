@@ -2,6 +2,12 @@
 
 Net.Code.Csv follows semantic versioning: a minor or patch version does not break code that compiles against an earlier version with the same major number.
 
+## Unreleased
+
+### Added
+
+- **An agent skill.** `netcsv` teaches a coding agent to use the library. See [The agent skill](AGENT_SKILL.md).
+
 ## 7.1.0
 
 Released 2026-12-25.

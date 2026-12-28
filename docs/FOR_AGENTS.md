@@ -1,6 +1,6 @@
 # For agents
 
-How to read, inspect and write CSV with Net.Code.Csv {{version}}: the call for each task, the rules to follow, and the fix for each error.
+How to read, inspect and write CSV with Net.Code.Csv: the call for each task, the rules to follow, and the fix for each error.
 
 This page is for coding agents, and for people who review their code. The tests of the library compile every C# example on it and run them. The other pages of this site give the details; the links lead to them.
 

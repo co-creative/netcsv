@@ -128,6 +128,13 @@ Background on the design is in [docs/design](https://github.com/co-creative/netc
 
 The [agent guide](https://co-creative.github.io/netcsv/FOR_AGENTS.html) gives the call for each task and the rules to follow. [llms.txt](https://co-creative.github.io/netcsv/llms.txt) lists every page of the documentation as Markdown. For hosts without a shell, [`netcsv mcp`](https://co-creative.github.io/netcsv/MCP.html) offers inspection, schema export, validation and a preview of the rows as read-only MCP tools, limited to the folders given with `--root`.
 
+For Claude Code, install the guide as a skill ([other agents](https://co-creative.github.io/netcsv/AGENT_SKILL.html)):
+
+```
+/plugin marketplace add co-creative/netcsv
+/plugin install netcsv@netcsv
+```
+
 ## Build
 
 You need the .NET SDK that `global.json` names, and the co-creative package feed in `nuget.config` (see `RELEASING.md`, "Setup"). The shared build, site builder, workflows and release come from the co-creative library kit (`kit.json`).

@@ -18,6 +18,7 @@
 		<ProjectReference Include="..\Net.Code.Csv.Tool\Net.Code.Csv.Tool.csproj" />
 	</ItemGroup>
 	<ItemGroup>
+		<PackageReference Include="CoCreative.DocSite" />
 		<PackageReference Include="Markdig" />
 		<PackageReference Include="Microsoft.CodeAnalysis.CSharp" />
 		<PackageReference Include="TUnit" />

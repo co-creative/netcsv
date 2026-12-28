@@ -26,6 +26,7 @@ The Net.Code.Csv documentation, published at [co-creative.github.io/netcsv](http
 
 - [The netcsv command](CLI.md): inspect a file and write a schema contract or a C# record from the shell, with JSON output for scripts and agents.
 - [The netcsv MCP server](MCP.md): the same inspection and schema export, plus a parsed preview, as read-only tools for agents in MCP hosts.
+- [The agent skill](AGENT_SKILL.md): how to install the skill that teaches a coding agent this library.
 - [The playground](PLAYGROUND.md): open a CSV file in the browser, check the detected dialect and types, sort and filter by typed values, see the rows that do not fit, and export a schema contract, a C# record or the filtered rows.
 
 ## Reference
