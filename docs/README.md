@@ -7,14 +7,13 @@ The Net.Code.Csv documentation, published at [co-creative.github.io/netcsv](http
 - [Overview](index.md)
 - [Install](INSTALL.md): the NuGet package and the platforms it runs on.
 - [Quickstart](QUICKSTART.md): read and write a small file.
+- [For agents](FOR_AGENTS.md): the call for each task, the rules and the fix for each error, for coding agents.
 
 ## Guide
 
 - [Reading with a data reader](READING.md): `IDataReader` over a file, stream or string.
 - [Reading into your own types](TYPED_READING.md): records and classes, column names, formats and `null`.
 - [Inspecting an unknown file](INSPECTING.md): detect the delimiter, header, encoding, formats and column types, and read the file back.
-- [The netcsv command](CLI.md): inspect a file and write a schema contract or a C# record from the shell, with JSON output for scripts and agents.
-- [The netcsv MCP server](MCP.md): the same inspection and schema export, plus a parsed preview, as read-only tools for agents in MCP hosts.
 - [Writing](WRITING.md): files, streams, strings, appending and quoting.
 - [Layout and behaviour](OPTIONS.md): every option, its default, and the strict and forgiving presets.
 - [Schemas](SCHEMAS.md): typed values from the data reader.
@@ -22,6 +21,11 @@ The Net.Code.Csv documentation, published at [co-creative.github.io/netcsv](http
 - [Multiple result sets](MULTIPLE_RESULT_SETS.md): several tables in one file.
 - [Errors](ERRORS.md): what is thrown when, and how to read past bad lines.
 - [Read reports](REPORTS.md): rows read and rejected, column ranges, and skipping invalid rows.
+
+## Tools
+
+- [The netcsv command](CLI.md): inspect a file and write a schema contract or a C# record from the shell, with JSON output for scripts and agents.
+- [The netcsv MCP server](MCP.md): the same inspection and schema export, plus a parsed preview, as read-only tools for agents in MCP hosts.
 - [The playground](PLAYGROUND.md): open a CSV file in the browser, check the detected dialect and types, sort and filter by typed values, see the rows that do not fit, and export a schema contract, a C# record or the filtered rows.
 
 ## Reference

@@ -38,14 +38,6 @@ Install-Package Net.Code.Csv
 
 The package depends on two small packages, which NuGet installs with it: `Ude.NetStandard`, which detects the encoding of a file, and `Microsoft.Bcl.AsyncInterfaces`, for writing from an `IAsyncEnumerable<T>`.
 
-## The netcsv command
-
-The [netcsv command](CLI.md) inspects a CSV file and writes a schema for it from the shell. It is a .NET tool in its own package, [Net.Code.Csv.Tool](https://www.nuget.org/packages/Net.Code.Csv.Tool), and needs .NET 10:
-
-```sh
-dotnet tool install -g Net.Code.Csv.Tool
-```
-
 ## Check that it works
 
 Add one `using` and read a line of CSV:
@@ -56,6 +48,14 @@ using Net.Code.Csv;
 using var reader = ReadCsv.FromString("Name,Age\nJohn,42", hasHeaders: true);
 reader.Read();
 Console.WriteLine(reader.GetString(0)); // John
+```
+
+## The netcsv command
+
+The [netcsv command](CLI.md) inspects a CSV file and writes a schema for it from the shell. It is a .NET tool in its own package, [Net.Code.Csv.Tool](https://www.nuget.org/packages/Net.Code.Csv.Tool), and needs .NET 10:
+
+```sh
+dotnet tool install -g Net.Code.Csv.Tool
 ```
 
 ## Versions

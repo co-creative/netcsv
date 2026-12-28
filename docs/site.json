@@ -14,6 +14,7 @@
   "tabs": [
     { "title": "Get started", "section": "start" },
     { "title": "Guide", "section": "guide" },
+    { "title": "Tools", "section": "tools" },
     { "title": "Reference", "section": "reference" },
     { "title": "Playground", "url": "playground/" }
   ],
@@ -36,15 +37,21 @@
         { "path": "READING.md", "title": "Reading with a data reader" },
         { "path": "TYPED_READING.md", "title": "Reading into your own types" },
         { "path": "INSPECTING.md", "title": "Inspecting an unknown file" },
-        { "path": "CLI.md", "title": "The netcsv command" },
-        { "path": "MCP.md", "title": "The netcsv MCP server" },
         { "path": "WRITING.md", "title": "Writing" },
         { "path": "OPTIONS.md", "title": "Layout and behaviour" },
         { "path": "SCHEMAS.md", "title": "Schemas" },
         { "path": "CUSTOM_TYPES.md", "title": "Custom types" },
         { "path": "MULTIPLE_RESULT_SETS.md", "title": "Multiple result sets" },
         { "path": "ERRORS.md", "title": "Errors" },
-        { "path": "REPORTS.md", "title": "Read reports" },
+        { "path": "REPORTS.md", "title": "Read reports" }
+      ]
+    },
+    {
+      "id": "tools",
+      "title": "Tools",
+      "pages": [
+        { "path": "CLI.md", "title": "The netcsv command" },
+        { "path": "MCP.md", "title": "The netcsv MCP server" },
         { "path": "PLAYGROUND.md", "title": "The playground" }
       ]
     },
