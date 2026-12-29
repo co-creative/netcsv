@@ -36,7 +36,7 @@ paket add Net.Code.Csv
 Install-Package Net.Code.Csv
 ```
 
-The package depends on two small packages, which NuGet installs with it: `Ude.NetStandard`, which detects the encoding of a file, and `Microsoft.Bcl.AsyncInterfaces`, for writing from an `IAsyncEnumerable<T>`.
+The package depends on two small packages, which NuGet installs with it: `Ude.NetStandard`, which detects the encoding of a file, and `System.ComponentModel.Annotations`, for the `[Column]` attribute on your own types.
 
 ## Check that it works
 

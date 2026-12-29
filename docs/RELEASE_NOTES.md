@@ -8,6 +8,10 @@ Net.Code.Csv follows semantic versioning: a minor or patch version does not brea
 
 - **An agent skill.** `netcsv` teaches a coding agent to use the library. See [The agent skill](AGENT_SKILL.md).
 
+### Changed
+
+- **One dependency less.** The package no longer depends on `Microsoft.Bcl.AsyncInterfaces`: .NET Standard 2.1 and .NET 10 have `IAsyncEnumerable<T>` themselves. If your own code uses that package through Net.Code.Csv, add a reference to it.
+
 ## 7.1.0
 
 Released 2026-12-25.
