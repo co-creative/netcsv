@@ -70,6 +70,16 @@ Console.WriteLine(report.RowsRejected); // 1
 record Person(string Name, int Age);
 ```
 
+## Run the netcsv command
+
+When `netcsv` is not installed, run it from its package. This needs the .NET 10 SDK or later, and installs nothing:
+
+```bash
+dotnet dnx Net.Code.Csv.Tool@7.1.0 --yes -- inspect orders.csv
+```
+
+What follows `--` is what follows `netcsv` in every command on this page.
+
 ## Rules
 
 1. **Pass `hasHeaders: true` when the first line holds the column names.** The default is `false`: the names are then read as a row of data, and typed reading fails on them.
