@@ -15,17 +15,17 @@ This page is for coding agents, and for people who review their code. The tests 
 
 | Task | Call |
 |---|---|
-| Read rows into a record or class | `ReadCsv.FromFile<T>(path, hasHeaders: true)`, `FromStream<T>` or `FromString<T>`: a lazy `IEnumerable<T>`. See [Reading into your own types](https://co-creative.github.io/netcsv/TYPED_READING.md). |
-| Read field by field | `ReadCsv.FromFile(path, hasHeaders: true)`: an `IDataReader`; dispose of it. See [Reading with a data reader](https://co-creative.github.io/netcsv/READING.md). |
-| Read typed values from the data reader | Pass a `schema`: `Schema.From<T>()`, or `new CsvSchemaBuilder().AddString("Name").AddDecimal("Amount").Schema`. See [Schemas](https://co-creative.github.io/netcsv/SCHEMAS.md). |
-| Read a file you know nothing about | `CsvInspector.InspectFile(path)`, then read with `inspection.Dialect` as the first argument of any `ReadCsv` method. See [Inspecting an unknown file](https://co-creative.github.io/netcsv/INSPECTING.md). |
+| Read rows into a record or class | `ReadCsv.FromFile<T>(path, hasHeaders: true)`, `FromStream<T>` or `FromString<T>`: a lazy `IEnumerable<T>`. See [Reading into your own types](references/TYPED_READING.md). |
+| Read field by field | `ReadCsv.FromFile(path, hasHeaders: true)`: an `IDataReader`; dispose of it. See [Reading with a data reader](references/READING.md). |
+| Read typed values from the data reader | Pass a `schema`: `Schema.From<T>()`, or `new CsvSchemaBuilder().AddString("Name").AddDecimal("Amount").Schema`. See [Schemas](references/SCHEMAS.md). |
+| Read a file you know nothing about | `CsvInspector.InspectFile(path)`, then read with `inspection.Dialect` as the first argument of any `ReadCsv` method. See [Inspecting an unknown file](references/INSPECTING.md). |
 | Write a record type for a file | `inspection.ToCSharp("Order", "MyNamespace")`; review it and add it to the project. |
-| Set the delimiter, quote, header line, comments or culture | The parameters `delimiter`, `quote`, `hasHeaders`, `comment` and `cultureInfo`. See [Layout and behaviour](https://co-creative.github.io/netcsv/OPTIONS.md). |
-| Read dates, booleans or numbers in another format | `[CsvFormat("dd/MM/yyyy")]` on the property or parameter, or `cultureInfo`. See [Reading into your own types](https://co-creative.github.io/netcsv/TYPED_READING.md). |
-| Keep reading past bad rows, and know which | `CsvBehaviour.Default with { InvalidRowAction = InvalidRowAction.Skip }` and a `CsvReadReport`. See [Read reports](https://co-creative.github.io/netcsv/REPORTS.md). |
-| Read several tables from one file | `emptyLineAction: EmptyLineAction.NextResult`, then `NextResult()`. See [Multiple result sets](https://co-creative.github.io/netcsv/MULTIPLE_RESULT_SETS.md). |
-| Write objects | `WriteCsv.ToFile(items, path, hasHeaders: true)`, `ToStream` or `ToString`. See [Writing](https://co-creative.github.io/netcsv/WRITING.md). |
-| Inspect or validate a file from a shell, or give an agent a CSV tool | The `netcsv` tool (package `Net.Code.Csv.Tool`): `netcsv inspect`, `netcsv schema`, `netcsv validate`, `netcsv mcp`. See [The netcsv command](https://co-creative.github.io/netcsv/CLI.md) and [The netcsv MCP server](https://co-creative.github.io/netcsv/MCP.md). |
+| Set the delimiter, quote, header line, comments or culture | The parameters `delimiter`, `quote`, `hasHeaders`, `comment` and `cultureInfo`. See [Layout and behaviour](references/OPTIONS.md). |
+| Read dates, booleans or numbers in another format | `[CsvFormat("dd/MM/yyyy")]` on the property or parameter, or `cultureInfo`. See [Reading into your own types](references/TYPED_READING.md). |
+| Keep reading past bad rows, and know which | `CsvBehaviour.Default with { InvalidRowAction = InvalidRowAction.Skip }` and a `CsvReadReport`. See [Read reports](references/REPORTS.md). |
+| Read several tables from one file | `emptyLineAction: EmptyLineAction.NextResult`, then `NextResult()`. See [Multiple result sets](references/MULTIPLE_RESULT_SETS.md). |
+| Write objects | `WriteCsv.ToFile(items, path, hasHeaders: true)`, `ToStream` or `ToString`. See [Writing](references/WRITING.md). |
+| Inspect or validate a file from a shell, or give an agent a CSV tool | The `netcsv` tool (package `Net.Code.Csv.Tool`): `netcsv inspect`, `netcsv schema`, `netcsv validate`, `netcsv mcp`. See [The netcsv command](references/CLI.md) and [The netcsv MCP server](references/MCP.md). |
 
 `ReadCsv`, `WriteCsv`, `CsvInspector`, `CsvDialect`, `CsvReadReport` and the attributes are in the namespace `Net.Code.Csv`; `CsvBehaviour` and the option enums are in `Net.Code.Csv.Impl`.
 
@@ -99,4 +99,4 @@ What follows `--` is what follows `netcsv` in every command on this page.
 | `MalformedCsvException` | A quoted field contains an unescaped quote, with `QuotesInsideQuotedFieldAction.ThrowException` (as in `CsvBehaviour.Strict()`). | Check `quote` and `escape` (`\` for files that write `\"`), or skip the row with `InvalidRowAction.Skip`. |
 | `CsvConversionException` | A field does not convert to the type asked for, such as `abc` for an `int`, or is out of range. Its `Hint` names a likely cause, such as a decimal comma or a day-first date. | Pass the right `cultureInfo` or `[CsvFormat]`, read the column as `string`, or skip the row with `InvalidRowAction.Skip`. |
 
-Each of them has the `LineNumber` of the line in the file, counting from 1. See [Errors](https://co-creative.github.io/netcsv/ERRORS.md).
+Each of them has the `LineNumber` of the line in the file, counting from 1. See [Errors](references/ERRORS.md).

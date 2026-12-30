@@ -1,6 +1,6 @@
 # The agent skill
 
-The `netcsv` skill teaches a coding agent to use Net.Code.Csv: the call for each task, the rules to follow, and the fix for each error. A skill is a Markdown file that an agent loads by itself when a task matches its description, so nobody has to point it to the documentation. Its text is the page [For agents](FOR_AGENTS.md), with links that work outside this site.
+The `netcsv` skill teaches a coding agent to use Net.Code.Csv: the call for each task, the rules to follow, and the fix for each error. A skill is a Markdown file that an agent loads by itself when a task matches its description, so nobody has to point it to the documentation. Its text is the page [For agents](FOR_AGENTS.md), with the pages it links to in the folder `references`, so the agent can read them without a network.
 
 ## Claude Code
 
@@ -28,10 +28,11 @@ Commit the files it writes, with `apm.yml` and `apm.lock.yaml`, which records th
 
 ## By hand
 
-Download [SKILL.md](https://raw.githubusercontent.com/co-creative/netcsv/master/plugins/netcsv/skills/netcsv/SKILL.md) and save it in the repository where the agent works, for example with GitHub Copilot as `.github/skills/netcsv/SKILL.md`:
+Copy the folder [skills/netcsv](https://github.com/co-creative/netcsv/tree/master/plugins/netcsv/skills/netcsv) into the repository where the agent works, for example with GitHub Copilot as `.github/skills/netcsv`:
 
 ```bash
-curl --create-dirs -o .github/skills/netcsv/SKILL.md https://raw.githubusercontent.com/co-creative/netcsv/master/plugins/netcsv/skills/netcsv/SKILL.md
+mkdir -p .github/skills
+curl -sL https://github.com/co-creative/netcsv/archive/refs/heads/master.tar.gz | tar -xz -C .github/skills --strip-components=4 netcsv-master/plugins/netcsv/skills/netcsv
 ```
 
 An agent without support for skills can read the same text at [FOR_AGENTS.md](https://co-creative.github.io/netcsv/FOR_AGENTS.md), and find every other page through [llms.txt](https://co-creative.github.io/netcsv/llms.txt).

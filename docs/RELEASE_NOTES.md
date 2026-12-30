@@ -6,7 +6,7 @@ Net.Code.Csv follows semantic versioning: a minor or patch version does not brea
 
 ### Added
 
-- **An agent skill.** `netcsv` teaches a coding agent to use the library. It also gives the command that runs the `netcsv` tool without installing it. See [The agent skill](AGENT_SKILL.md).
+- **An agent skill.** `netcsv` teaches a coding agent to use the library. It also gives the command that runs the `netcsv` tool without installing it, and has the pages it links to, so it can be read without a network. See [The agent skill](AGENT_SKILL.md).
 
 ### Changed
 

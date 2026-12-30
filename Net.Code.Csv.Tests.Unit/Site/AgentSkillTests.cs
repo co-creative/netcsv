@@ -25,10 +25,9 @@ public sealed class AgentSkillTests
     [Test]
     public async Task Skill_IsUpToDate()
     {
-        var expected = Normalize(AgentGuide.Skill(Docs));
-        var actual = Normalize(File.ReadAllText(Path.Combine(Repository, SkillPath)));
+        var outOfDate = AgentGuide.OutOfDate(Docs, Path.Combine(Repository, SkillPath));
 
-        await Assert.That(expected == actual).IsTrue().Because($"{SkillPath} is out of date. Regenerate it with: {RegenerateCommand}");
+        await Assert.That(outOfDate).IsEmpty().Because($"the skill is out of date. Regenerate it with: {RegenerateCommand}");
     }
 
     [Test]
@@ -37,7 +36,7 @@ public sealed class AgentSkillTests
         var skill = Normalize(AgentGuide.Skill(Docs));
 
         await Assert.That(skill.StartsWith("---\nname: netcsv\ndescription: \"", StringComparison.Ordinal)).IsTrue();
-        await Assert.That(skill.Contains("](https://co-creative.github.io/netcsv/TYPED_READING.md", StringComparison.Ordinal)).IsTrue();
+        await Assert.That(skill.Contains("](references/TYPED_READING.md", StringComparison.Ordinal)).IsTrue();
         await Assert.That(skill.Contains("](TYPED_READING.md", StringComparison.Ordinal)).IsFalse();
         await Assert.That(skill.Contains("{{version}}", StringComparison.Ordinal)).IsFalse().Because("only the site build knows the version");
     }
